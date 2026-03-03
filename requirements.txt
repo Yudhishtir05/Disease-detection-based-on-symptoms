@@ -1,0 +1,17 @@
+pandas
+scikit-learn
+nltk
+requests
+beautifulsoup4
+xgboost
+matplotlib
+numpy
+google-search-results
+googlesearch-python
+neural_structured_learning
+tensorflow
+imbalanced-learn
+keras
+seaborn
+tf_keras
+tensorflow_estimator
