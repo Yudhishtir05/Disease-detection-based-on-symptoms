@@ -1,5 +1,5 @@
 services:
-  # Python FastAPI Backend
+  # 1. Python FastAPI Backend
   - type: web
     name: vitalis-ai-backend
     env: python
@@ -12,3 +12,22 @@ services:
         value: 3.11.8
       - key: GEMINI_API_KEY
         sync: false
+
+  # 2. React Frontend Static Site
+  - type: static
+    name: vitalis-ai-frontend
+    region: oregon
+    plan: free
+    rootDir: "Front end"
+    buildCommand: "npm install && npm run build"
+    staticPublishPath: "dist"
+    routes:
+      - type: rewrite
+        source: "/*"
+        destination: "/index.html"
+    envVars:
+      - key: VITE_API_BASE_URL
+        fromService:
+          type: web
+          name: vitalis-ai-backend
+          property: host
