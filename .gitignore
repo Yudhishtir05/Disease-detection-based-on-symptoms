@@ -1,0 +1,33 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+denv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+.output/
+.tanstack/
+.nitro/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+
+# Database & SQLite
+*.db-journal
+*.sqlite3
+
+# Logs & Temporary Files
+logs/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
